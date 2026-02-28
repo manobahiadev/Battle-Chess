@@ -1,0 +1,7 @@
+{
+  "name": "Battle Chess",
+  "description": "A chess variant where captures are decided by a realistic battle mechanic based on piece strength.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
